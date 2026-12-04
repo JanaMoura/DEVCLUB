@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.input-1 {
+    border: 2px;
+    color: green;
+    border: solid;
+    margin-top: 5px;
+    border-radius: 2px;
+}
+
+.input-1::placeholder {
+    color: red;
+}
+
+p {
+    color: blue;
+}
+
+p::first-line {
+    color: chocolate;
+}
+
+h1::after {
+content: "🚀";
+}
+
+h1::before {
+content: "🚀";
+}
